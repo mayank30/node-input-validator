@@ -1,7 +1,6 @@
 # ide
 node_modules
 .idea
-.vscode
 
 # others
 docs
@@ -20,3 +19,4 @@ esm
 # extra files
 t.js
 test.js
+config.bat
